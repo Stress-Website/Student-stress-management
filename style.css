@@ -98,3 +98,27 @@ section p{
     margin:auto;
     line-height: 1.6;
 }
+.info-section {
+    background: linear-gradient(to right, #e3f2fd, #fce4ec);
+    padding: 40px;
+    text-align: center;
+    border-radius: 10px;
+    margin: 30px;
+    box-shadow:0px 4px 15px rgba(0,0,0,0.2);
+    margin-bottom: 15px;
+}
+.learn-image {
+    width: 40%;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.signs-img{
+    width:40%;
+    display: block;
+    margin: 30px auto;
+    border-radius: 15px;
+
+}
